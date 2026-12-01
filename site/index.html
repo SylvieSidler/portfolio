@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sylvie Sidler – Ingénieure logiciel & DevOps</title>
+<meta name="description" content="Portfolio de Sylvie Sidler : projets logiciel, stages et exercices de cyberdéfense.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<nav class="nav" aria-label="Navigation principale"><div class="wrap">
+<a class="brand" href="index.html">Sylvie Sidler</a>
+<ul><li><a href="index.html" aria-current="page">Projets</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="cv.html">CV</a></li></ul>
+</div></nav>
+<header>
+  <div class="wrap">
+    <h1>Sylvie <span>Sidler</span></h1>
+    <p class="role">Ingénieure logiciel et DevOps, avec une culture sécurité.</p>
+    <p class="lead">Diplômée de TELECOM Nancy (spécialité Internet Systems and Security). J’aime concevoir, automatiser et déployer des systèmes fiables, du code C embarqué aux services conteneurisés.</p>
+    <ul class="links">
+      <li><a href="https://github.com/SylvieSidler">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/sylvie-sidler-956787257">LinkedIn</a></li>
+      <li><a href="cv.html">Voir mon CV</a></li>
+      <li><a href="mailto:sylvie@famille-sidler.com">Me contacter</a></li>
+    </ul>
+  </div>
+</header>
+<main id="contenu">
+<section id="projets">
+  <div class="wrap">
+    <h2>Projets</h2>
+    <p class="intro">Stages, exercices et projets d’école. La barre colorée à gauche distingue les stages, les événements et les projets d’école.</p>
+    <div class="filters" role="group" aria-label="Filtrer les projets">
+      <button type="button" data-f="all" aria-pressed="true">Tous</button>
+      <button type="button" data-f="stage" aria-pressed="false">Stages</button>
+      <button type="button" data-f="event" aria-pressed="false">Événements</button>
+      <button type="button" data-f="ecole" aria-pressed="false">Projets d’école</button>
+    </div>
+    <ul class="list" id="list">
+      <li class="p" data-c="stage">
+        <div class="ctx">Stage, 2025<br>Fournier Industries</div>
+        <div>
+          <h3>Vidéosurveillance temps réel et OFOLUX</h3>
+          <p>Conception et déploiement d’une application de vidéosurveillance en temps réel : développement fullstack, interface web sécurisée (recommandations OWASP, reverse proxy NGINX) et architecture Docker à cinq services. Finalisation d’OFOLUX, qui pilote les ambiances lumineuses dans les transports en commun.</p>
+          <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>C/C++</li><li>Redis</li><li>ESP32</li><li>Docker</li><li>NGINX</li></ul>
+        </div>
+      </li>
+      <li class="p" data-c="stage">
+        <div class="ctx">Stage de fin d’études, 2026<br>Snowball Technology</div>
+        <div>
+          <h3>PKI et automatisation ACME</h3>
+          <p>Mise en place d’une PKI opérationnelle, puis automatisation de l’émission, du renouvellement et de la révocation de certificats TLS via le protocole ACME. Rédaction d’un rapport de veille et de préconisations sur la cryptographie post-quantique.</p>
+          <ul class="tags"><li>Python</li><li>EJBCA</li><li>Docker</li><li>NGINX</li><li>Bash</li><li>Windows IIS</li></ul>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 2e année<br>Projet industriel</div>
+        <div>
+          <h3>Orchestrateur de scanners de vulnérabilités</h3>
+          <p>Conception d’un orchestrateur qui pilote des scanners web distribués (OWASP, Nmap, Nikto), écrit en C.</p>
+          <ul class="tags"><li>C</li><li>OWASP</li><li>Nmap</li><li>Nikto</li></ul>
+          <a href="https://github.com/SylvieSidler/scanner-orchestrator">Code sur GitHub</a>
+        </div>
+      </li>
+      <li class="p" data-c="event">
+        <div class="ctx">Février 2026<br>Cyber Humanum Est</div>
+        <div>
+          <h3>Exercice de cyberguerre</h3>
+          <p>Trois jours d’exercice sous l’égide du ComCyber, avec plus de 120 étudiants : scans, exploitation web et cracking, en équipe et sous contrainte de temps.</p>
+          <ul class="tags"><li>Red team</li><li>Exploitation web</li><li>Cracking</li><li>Travail d’équipe</li></ul>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 2e année</div>
+        <div>
+          <h3>Compilateur mini-Python vers assembleur</h3>
+          <p>Création d’un compilateur pour un langage « mini-Python » : génération de l’arbre syntaxique, puis production de code assembleur.</p>
+          <ul class="tags"><li>Python</li><li>Assembleur</li><li>Arbre syntaxique</li></ul>
+          <a href="https://github.com/SylvieSidler/compilation">Code sur GitHub</a>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 2e année<br>Avec l’Inria</div>
+        <div>
+          <h3>Kilobots : un protocole collaboratif sur un essaim de robots</h3>
+          <p>Projet de recherche interdisciplinaire de cinq mois avec un laboratoire de l’Inria : reproduction d’un protocole collaboratif sur un essaim de robots Kilobots.</p>
+          <ul class="tags"><li>C</li><li>Robotique</li><li>Systèmes distribués</li></ul>
+          <a href="https://github.com/SylvieSidler/PIDR-kilobots">Code sur GitHub</a>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 2e année</div>
+        <div>
+          <h3>PacmanIA</h3>
+          <p>Développement de plusieurs algorithmes d’intelligence artificielle pour un jeu Pacman : glouton, A* et Dijkstra.</p>
+          <ul class="tags"><li>Python</li><li>A*</li><li>Dijkstra</li></ul>
+          <a href="https://github.com/SylvieSidler/PacmanIA">Code sur GitHub</a>
+        </div>
+      </li>
+      <li class="p" data-c="event">
+        <div class="ctx">Chaque décembre<br>Advent of Code</div>
+        <div>
+          <h3>Défis algorithmiques quotidiens</h3>
+          <p>Participation à l’Advent of Code, le calendrier de puzzles de programmation : un exercice pour pratiquer l’algorithmique et comparer les approches.</p>
+          <ul class="tags"><li>Algorithmique</li></ul>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 2e année<br>Coding Week</div>
+        <div>
+          <h3>Un jeu de type Codenames en cinq jours</h3>
+          <p>Création d’un jeu inspiré de Codenames pendant une semaine entièrement dédiée au projet.</p>
+          <ul class="tags"><li>Java</li><li>Travail d’équipe</li></ul>
+          <a href="https://github.com/SylvieSidler/CodingWeek">Code sur GitHub</a>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 1re année</div>
+        <div>
+          <h3>CleanMap</h3>
+          <p>Plateforme collaborative pour organiser et signaler des actions de nettoyage de l’environnement.</p>
+          <ul class="tags"><li>HTML</li><li>Web</li></ul>
+          <a href="https://github.com/SylvieSidler/CleanMap">Code sur GitHub</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><strong>Me contacter</strong></p>
+    <p><a href="mailto:sylvie@famille-sidler.com">sylvie@famille-sidler.com</a></p>
+    <p><a href="https://www.linkedin.com/in/sylvie-sidler-956787257">LinkedIn</a> et <a href="https://github.com/SylvieSidler">GitHub</a></p>
+  </div>
+</footer>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filters button');
+  var items=document.querySelectorAll('#list .p');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      var f=b.getAttribute('data-f');
+      btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      items.forEach(function(it){it.hidden=!(f==='all'||it.getAttribute('data-c')===f);});
+    });
+  });
+})();
+</script>
+</body>
+</html>
