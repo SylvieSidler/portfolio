@@ -14,7 +14,7 @@
       {% for skill in data.skills %}
       <div>
         <dt>{{ skill.category }}</dt>
-        <dd><ul class="tags">{% for item in skill.items %}<li>{{ item }}</li>{% endfor %}</ul></dd>
+        <dd><ul class="tags">{% for item in skill["items"] %}<li>{{ item }}</li>{% endfor %}</ul></dd>
       </div>
       {% endfor %}
     </dl>
