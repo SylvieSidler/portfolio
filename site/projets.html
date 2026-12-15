@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projets – Sylvie Sidler</title>
+<meta name="description" content="Expériences professionnelles, projets techniques et réalisations de Sylvie Sidler en développement et cybersécurité.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<nav class="nav" aria-label="Navigation principale"><div class="wrap">
+<a class="brand" href="index.html">Sylvie Sidler</a>
+<ul><li><a href="index.html">Accueil</a></li><li><a href="projets.html" aria-current="page">Projets</a></li><li><a href="cv.html">CV</a></li><li><a href="a-propos.html">À propos</a></li></ul>
+</div></nav>
+<div class="page-head"><div class="wrap">
+  <h1>Projets</h1>
+  <p class="lead">Expériences professionnelles, exercices et projets d’école.</p>
+</div></div>
+<main id="contenu">
+<section id="projets">
+  <div class="wrap">
+    <h2>Expériences et réalisations</h2>
+    <p class="intro">Expériences professionnelles, exercices et projets d’école. La barre colorée à gauche distingue l’expérience professionnelle, les événements et les projets d’école.</p>
+    <div class="filters" role="group" aria-label="Filtrer les projets">
+      <button type="button" data-f="all" aria-pressed="true">Tous</button>
+      <button type="button" data-f="stage" aria-pressed="false">Expérience pro</button>
+      <button type="button" data-f="event" aria-pressed="false">Événements</button>
+      <button type="button" data-f="ecole" aria-pressed="false">Projets d’école</button>
+    </div>
+    <ul class="list" id="list">
+      <li class="p" data-c="stage">
+        <div class="ctx">Depuis octobre 2026<br>Headmind Partners, Paris</div>
+        <div>
+          <h3>Consultante cybersécurité</h3>
+          <p>Formation DevSecOps, PKI (ADCS) et authentification. <br>Contributions internes : veille sur la cryptographie post-quantique, projet IAM pour agents IA. <br>Préparation de la certification ISC2 CC.</p>
+          <ul class="tags"><li>Conseil en cybersécurité</li><li>PKI</li><li>ADCS</li><li>DevSecOps</li><li>Authentification</li><li>PQC</li></ul>
+        </div>
+      </li>
+      <li class="p" id="pki-acme" data-c="stage">
+        <div class="ctx">Stage de fin d’études<br>Mars – août 2026<br>Snowball Technology, Luxembourg</div>
+        <div>
+          <h3>PKI et automatisation ACME</h3>
+          <p>Développement et mise en place d’un PoC de solution de gestion du cycle de vie des certificats (Certificate Lifecycle Management) dans le cadre des infrastructures de clé publique (PKI).</p>
+          <p>Réalisation d'un outil Python d'inventaire et d'audit de certificats du réseau local, visualisation via Dashboard web (NGINX et Docker) et journalisation vers un SIEM Splunk.</p>
+          <p>Mise en place d’une PKI opérationnelle sur EJBCA, puis automatisation du cycle de vie complet de certificats TLS (émission, renouvellement, révocation) via le protocole ACME, avec des certificats valides 3 jours.</p> 
+          <p>Rédaction d'un rapport de veille et de préconisations sur l’automatisation et la cryptographie post-quantique.</p>
+          <ul class="tags"><li>PKI</li><li>EJBCA</li><li>ACME</li><li>Certificats TLS</li><li>PQC</li><li>Python</li><li>Docker</li><li>NGINX</li><li>Windows IIS</li><li>Bash</li></ul>
+        </div>
+      </li>
+      <li class="p" id="video-surveillance" data-c="stage">
+        <div class="ctx">Stage R&amp;D<br>Juin – août 2025<br>Fournier Industries, Toulon</div>
+        <div>
+          <h3>Vidéoprotection temps réel et OFOLUX</h3>
+          <p>Conception, prototypage et déploiement d’un logiciel de vidéoprotection en temps réel pour les transports en commun : développement fullstack d’une architecture Docker à cinq services, dont une interface web et une API REST. <br>Sécurité dès la conception (authentification, sessions protégées, entrées assainies, traces d’audit, recommandations OWASP, reverse proxy NGINX). </p>
+          <p>Finalisation d’OFOLUX, module embarqué permettant de piloter les ambiances lumineuses des transports en commun, en service depuis.</p>
+          <ul class="tags"><li>Fullstack</li><li>Security by design</li><li>OWASP</li><li>Node.js</li><li>EJS</li><li>API REST</li><li>C/C++</li><li>ESP32</li><li>Docker</li><li>NGINX</li><li>Redis</li></ul>
+        </div>
+      </li>
+      <li class="p" id="scanner-orchestrator" data-c="ecole">
+        <div class="ctx">École, 2e année<br>Projet de réseau  industriel</div>
+        <div>
+          <h3>Orchestrateur de scanners de vulnérabilités</h3>
+          <p>Orchestrateur écrit en C qui envoie des commandes à des agents distants et collecte leurs résultats de scan (Nmap, OWASP ZAP, Nikto), avec une communication orchestrateur–agents chiffrée via OpenSSL.</p>
+          <ul class="tags"><li>C</li><li>Architecture distribuée</li><li>OpenSSL</li><li>Nmap</li><li>OWASP ZAP</li><li>Nikto</li><li>Scan de vulnérabilités</li></ul>
+          <a href="https://github.com/SylvieSidler/scanner-orchestrator">Voir sur GitHub</a>
+        </div>
+      </li>
+      <li class="p" data-c="event">
+        <div class="ctx">Février 2026<br>Cyber Humanum Est</div>
+        <div>
+          <h3>Exercice de cyberguerre</h3>
+          <p>Trois jours d’exercice sous l’égide du ComCyber, avec plus de 120 étudiants : scans, exploitation web et cracking, en équipe et sous contrainte de temps.</p>
+          <ul class="tags"><li>Red team</li><li>Pentest</li><li>Exploitation web</li><li>Cracking de mots de passe</li><li>Travail d’équipe</li></ul>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 2e année</div>
+        <div>
+          <h3>Compilateur mini-Python vers assembleur</h3>
+          <p>Création d’un compilateur pour un langage « mini-Python » : génération de l’arbre syntaxique, puis production de code assembleur.</p>
+          <ul class="tags"><li>Python</li><li>Compilation</li><li>Analyse syntaxique</li><li>AST</li><li>Assembleur</li></ul>
+          <a href="https://github.com/SylvieSidler/compilation">Voir sur GitHub</a>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 2e année<br>Avec l’Inria</div>
+        <div>
+          <h3>Kilobots : un protocole collaboratif sur un essaim de robots</h3>
+          <p>Projet de recherche interdisciplinaire de cinq mois avec un laboratoire de l’Inria : reproduction d’un protocole collaboratif sur un essaim de robots Kilobots.</p>
+          <ul class="tags"><li>C</li><li>Recherche</li><li>Robotique en essaim</li><li>Systèmes distribués</li></ul>
+          <a href="https://github.com/SylvieSidler/PIDR-kilobots">Voir sur GitHub</a>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 2e année</div>
+        <div>
+          <h3>PacmanIA</h3>
+          <p>Développement de plusieurs algorithmes d’intelligence artificielle pour un jeu Pacman : glouton, A* et Dijkstra.</p>
+          <ul class="tags"><li>Python</li><li>IA</li><li>Algorithmes de recherche</li><li>A*</li><li>Dijkstra</li></ul>
+          <a href="https://github.com/SylvieSidler/PacmanIA">Voir sur GitHub</a>
+        </div>
+      </li>
+      <li class="p" data-c="event">
+        <div class="ctx">Chaque décembre<br>Advent of Code</div>
+        <div>
+          <h3>Défis algorithmiques quotidiens</h3>
+          <p>Participation à l’Advent of Code, le calendrier de puzzles de programmation : un exercice pour pratiquer l’algorithmique et comparer les approches.</p>
+          <ul class="tags"><li>Algorithmique</li><li>Résolution de problèmes</li></ul>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 2e année<br>Coding Week</div>
+        <div>
+          <h3>Un jeu de type Codenames en cinq jours</h3>
+          <p>Création d’un jeu inspiré de Codenames pendant une semaine entièrement dédiée au projet.</p>
+          <ul class="tags"><li>Java</li><li>Sprint de 5 jours</li><li>Travail d’équipe</li></ul>
+          <a href="https://github.com/SylvieSidler/CodingWeek">Voir sur GitHub</a>
+        </div>
+      </li>
+      <li class="p" data-c="ecole">
+        <div class="ctx">École, 1re année</div>
+        <div>
+          <h3>CleanMap</h3>
+          <p>Application web avec comptes utilisateurs pour signaler des sites à nettoyer sur une carte et coordonner les bénévoles via un forum par site.</p>
+          <ul class="tags"><li>Python</li><li>Flask</li><li>Authentification</li><li>Cartographie</li><li>HTML/CSS</li></ul>
+          <a href="https://github.com/SylvieSidler/CleanMap">Voir sur GitHub</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="footer-label">Me retrouver et me contacter</p>
+    <ul class="footer-links">
+      <li><a href="https://www.linkedin.com/in/sylvie-sidler-956787257">LinkedIn</a></li>
+      <li><a href="https://github.com/SylvieSidler">GitHub</a></li>
+      <li><a href="mailto:sylvie@famille-sidler.com">E-mail</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
