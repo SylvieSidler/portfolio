@@ -1,0 +1,476 @@
+{
+  "site": {
+    "name": "Sylvie Sidler",
+    "first_name": "Sylvie",
+    "last_name": "Sidler",
+    "email": "sylvie@famille-sidler.com",
+    "linkedin": "https://www.linkedin.com/in/sylvie-sidler-956787257",
+    "github": "https://github.com/SylvieSidler"
+  },
+  "pages": {
+    "home": {
+      "title": "Sylvie Sidler – Ingénieure logiciel et cybersécurité",
+      "description": "Portfolio de Sylvie Sidler, ingénieure logiciel et cybersécurité : projets, parcours et expertise en PKI, TLS et développement sécurisé."
+    },
+    "projects": {
+      "title": "Projets – Sylvie Sidler",
+      "description": "Expériences professionnelles, projets techniques et réalisations de Sylvie Sidler en développement et cybersécurité."
+    },
+    "cv": {
+      "title": "CV – Sylvie Sidler",
+      "description": "Compétences, expériences, certifications et formation de Sylvie Sidler, ingénieure logiciel et cybersécurité."
+    },
+    "about": {
+      "title": "À propos – Sylvie Sidler",
+      "description": "Parcours, motivations, TELECOM Nancy et Anim’Est."
+    }
+  },
+  "home": {
+    "role": "Ingénieure logiciel et cybersécurité",
+    "introduction": "Consultante cybersécurité chez Headmind Partners et diplômée de TELECOM Nancy. Je conçois et sécurise des systèmes, de la cryptographie appliquée (PKI, TLS, ACME) au développement fullstack et embarqué.",
+    "highlights": [
+      {
+        "label": "En poste",
+        "text": "Consultante cybersécurité chez Headmind Partners"
+      },
+      {
+        "label": "Formation",
+        "text": "Diplômée de TELECOM Nancy, spécialité Internet Systems and Security"
+      },
+      {
+        "label": "Domaines",
+        "text": "PKI, TLS, ACME, développement sécurisé et systèmes embarqués"
+      }
+    ],
+    "featured_projects": [
+      "snowball-pki",
+      "fournier-video",
+      "scanner-orchestrator"
+    ]
+  },
+  "about": {
+    "who": [
+      "Diplômée de TELECOM Nancy en 2026 (spécialité Internet Systems and Security), je suis consultante cybersécurité chez Headmind Partners depuis octobre 2026. Entre l’école, la recherche et mes stages, ce que je préfère reste le même : écrire du code qui fonctionne, qui est sécurisé, et le mettre en production.",
+      "En dehors des cours, je me suis investie pendant quatre ans dans l’organisation d’Anim’Est, une convention de culture japonaise et pop culture. La coordination d’équipes et de partenaires m’a appris à faire avancer un projet collectif dans la durée."
+    ],
+    "motivation": [
+      "Ce qui me motive avant tout, c’est de partir d’une idée et de la voir devenir un projet abouti. De la conception et de l’architecture au développement, aux tests et à la mise en service, j’aime contribuer à chaque étape et trouver des solutions concrètes. Mes expériences en développement full stack, en R&D, dans l’embarqué et autour de la sécurité m’ont donné envie d’explorer ces différents domaines.",
+      "Je reste ouverte aux échanges autour de projets : participer à leur réalisation de bout en bout au sein d’une équipe et continuer à apprendre. Si mon parcours vous intéresse, n’hésitez pas à me contacter."
+    ],
+    "telecom": {
+      "description": "TELECOM Nancy est une école d’ingénieurs en informatique de l’Université de Lorraine. J’y ai suivi l’approfondissement Internet, Systèmes connectés et Sécurité (ISS), centré sur la cybersécurité : sécurité des réseaux, des systèmes et des applications, tests d’intrusion, cryptographie, analyse de malwares et sécurité des objets connectés.",
+      "url": "https://telecomnancy.univ-lorraine.fr/formation/approfondissements/internet-systemes-connectes-et-securite/",
+      "link_text": "L’approfondissement ISS sur le site de l’école"
+    }
+  },
+  "skills": [
+    {
+      "category": "Développement",
+      "items": [
+        "Python",
+        "C / C++",
+        "JavaScript / Node.js",
+        "EJS",
+        "HTML / CSS",
+        "Java",
+        "Bash",
+        "API REST"
+      ]
+    },
+    {
+      "category": "Cybersécurité",
+      "items": [
+        "Cryptographie appliquée",
+        "PKI (EJBCA, ADCS)",
+        "Certificats TLS",
+        "ACME",
+        "Cryptographie post-quantique",
+        "OWASP",
+        "Nmap, OWASP ZAP, Nikto",
+        "SIEM (Splunk)"
+      ]
+    },
+    {
+      "category": "Systèmes et réseau",
+      "items": [
+        "Docker",
+        "NGINX (reverse proxy)",
+        "Windows IIS",
+        "Redis",
+        "Linux",
+        "TLS / HTTPS",
+        "Notions Kubernetes"
+      ]
+    },
+    {
+      "category": "Embarqué",
+      "items": [
+        "ESP32",
+        "C embarqué"
+      ]
+    },
+    {
+      "category": "Outils",
+      "items": [
+        "Git",
+        "Figma",
+        "VS Code",
+        "IntelliJ",
+        "LaTeX",
+        "Typst"
+      ]
+    },
+    {
+      "category": "Langues",
+      "items": [
+        "Français : langue maternelle",
+        "Anglais : C1 (TOEIC 965/990)",
+        "Allemand : intermédiaire"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "headmind",
+      "category": "stage",
+      "context": [
+        "Depuis octobre 2026",
+        "Headmind Partners, Paris"
+      ],
+      "project_title": "Consultante cybersécurité",
+      "project_paragraphs": [
+        "Formation DevSecOps, PKI (ADCS) et authentification.",
+        "Contributions internes : veille sur la cryptographie post-quantique, projet IAM pour agents IA.",
+        "Préparation de la certification ISC2 CC."
+      ],
+      "tags": [
+        "Conseil en cybersécurité",
+        "PKI",
+        "ADCS",
+        "DevSecOps",
+        "Authentification",
+        "PQC"
+      ],
+      "cv": {
+        "period": "Depuis octobre 2026",
+        "location": "Paris",
+        "title": "Consultante cybersécurité, Headmind Partners",
+        "summary": "Formation DevSecOps, PKI (ADCS) et authentification. Contributions internes : veille sur la cryptographie post-quantique, quiz interne sur les PKI et retour d’expérience sur ACME."
+      }
+    },
+    {
+      "id": "snowball-pki",
+      "category": "stage",
+      "context": [
+        "Stage de fin d’études",
+        "Mars – août 2026",
+        "Snowball Technology, Luxembourg"
+      ],
+      "project_title": "PKI et automatisation ACME",
+      "project_paragraphs": [
+        "Développement et mise en place d’un PoC de solution de gestion du cycle de vie des certificats (Certificate Lifecycle Management) dans le cadre des infrastructures de clé publique (PKI).",
+        "Réalisation d'un outil Python d'inventaire et d'audit de certificats du réseau local, visualisation via Dashboard web (NGINX et Docker) et journalisation vers un SIEM Splunk.",
+        "Mise en place d’une PKI opérationnelle sur EJBCA, puis automatisation du cycle de vie complet de certificats TLS (émission, renouvellement, révocation) via le protocole ACME, avec des certificats valides 3 jours.",
+        "Rédaction d'un rapport de veille et de préconisations sur l’automatisation et la cryptographie post-quantique."
+      ],
+      "tags": [
+        "PKI",
+        "EJBCA",
+        "ACME",
+        "Certificats TLS",
+        "PQC",
+        "Python",
+        "Docker",
+        "NGINX",
+        "Windows IIS",
+        "Bash"
+      ],
+      "featured_description": "Mise en place d’une PKI opérationnelle et automatisation du cycle de vie des certificats TLS.",
+      "cv": {
+        "period": "Mars – août 2026",
+        "location": "Luxembourg",
+        "title": "Stage de fin d’études, Snowball Technology",
+        "summary": "Mise en place d’une PKI opérationnelle sur EJBCA. Automatisation du cycle de vie complet de certificats TLS (émission, renouvellement et révocation) via le protocole ACME, avec des durées de validité de 3 jours. Rapport de veille et de préconisations sur l’automatisation et la cryptographie post-quantique."
+      }
+    },
+    {
+      "id": "fournier-video",
+      "category": "stage",
+      "context": [
+        "Stage R&D",
+        "Juin – août 2025",
+        "Fournier Industries, Toulon"
+      ],
+      "project_title": "Vidéoprotection temps réel et OFOLUX",
+      "project_paragraphs": [
+        "Conception, prototypage et déploiement d’un logiciel de vidéoprotection en temps réel pour les transports en commun : développement fullstack d’une architecture Docker à cinq services, dont une interface web et une API REST. Sécurité dès la conception (authentification, sessions protégées, entrées assainies, traces d’audit, recommandations OWASP, reverse proxy NGINX).",
+        "Finalisation d’OFOLUX, module embarqué permettant de piloter les ambiances lumineuses des transports en commun, en service depuis."
+      ],
+      "tags": [
+        "Fullstack",
+        "Security by design",
+        "OWASP",
+        "Node.js",
+        "EJS",
+        "API REST",
+        "C/C++",
+        "ESP32",
+        "Docker",
+        "NGINX",
+        "Redis"
+      ],
+      "featured_description": "Conception d’une application fullstack conteneurisée, sécurisée dès la conception, pour les transports en commun.",
+      "cv": {
+        "period": "Juin – août 2025",
+        "location": "Toulon",
+        "title": "Stage assistante ingénieure R&D, Fournier Industries",
+        "summary": "Conception, prototypage et déploiement d’un logiciel de vidéoprotection en temps réel pour les transports en commun : architecture Docker à cinq services, dont une interface web et une API REST. Sécurité dès la conception : authentification, sessions protégées, entrées assainies, traces d’audit, recommandations OWASP et reverse proxy. Finalisation d’OFOLUX, qui pilote les ambiances lumineuses des transports en commun, en service depuis la fin du stage."
+      }
+    },
+    {
+      "id": "scanner-orchestrator",
+      "category": "ecole",
+      "context": [
+        "École, 2e année",
+        "Projet de réseau industriel"
+      ],
+      "project_title": "Orchestrateur de scanners de vulnérabilités",
+      "project_paragraphs": [
+        "Orchestrateur écrit en C qui envoie des commandes à des agents distants et collecte leurs résultats de scan (Nmap, OWASP ZAP, Nikto), avec une communication orchestrateur–agents chiffrée via OpenSSL."
+      ],
+      "tags": [
+        "C",
+        "Architecture distribuée",
+        "OpenSSL",
+        "Nmap",
+        "OWASP ZAP",
+        "Nikto",
+        "Scan de vulnérabilités"
+      ],
+      "github_url": "https://github.com/SylvieSidler/scanner-orchestrator",
+      "featured_description": "Projet en C coordonnant des outils de scan avec une communication chiffrée entre agents."
+    },
+    {
+      "id": "cyber-humanum-est",
+      "category": "event",
+      "context": [
+        "Février 2026",
+        "Cyber Humanum Est"
+      ],
+      "project_title": "Exercice de cyberguerre",
+      "project_paragraphs": [
+        "Trois jours d’exercice sous l’égide du ComCyber, avec plus de 120 étudiants : scans, exploitation web et cracking, en équipe et sous contrainte de temps."
+      ],
+      "tags": [
+        "Red team",
+        "Pentest",
+        "Exploitation web",
+        "Cracking de mots de passe",
+        "Travail d’équipe"
+      ]
+    },
+    {
+      "id": "mini-python-compiler",
+      "category": "ecole",
+      "context": [
+        "École, 2e année"
+      ],
+      "project_title": "Compilateur mini-Python vers assembleur",
+      "project_paragraphs": [
+        "Création d’un compilateur pour un langage « mini-Python » : génération de l’arbre syntaxique, puis production de code assembleur."
+      ],
+      "tags": [
+        "Python",
+        "Compilation",
+        "Analyse syntaxique",
+        "AST",
+        "Assembleur"
+      ],
+      "github_url": "https://github.com/SylvieSidler/compilation"
+    },
+    {
+      "id": "kilobots",
+      "category": "ecole",
+      "context": [
+        "École, 2e année",
+        "Avec l’Inria"
+      ],
+      "project_title": "Kilobots : un protocole collaboratif sur un essaim de robots",
+      "project_paragraphs": [
+        "Projet de recherche interdisciplinaire de cinq mois avec un laboratoire de l’Inria : reproduction d’un protocole collaboratif sur un essaim de robots Kilobots."
+      ],
+      "tags": [
+        "C",
+        "Recherche",
+        "Robotique en essaim",
+        "Systèmes distribués"
+      ],
+      "github_url": "https://github.com/SylvieSidler/PIDR-kilobots"
+    },
+    {
+      "id": "pacmania",
+      "category": "ecole",
+      "context": [
+        "École, 2e année"
+      ],
+      "project_title": "PacmanIA",
+      "project_paragraphs": [
+        "Développement de plusieurs algorithmes d’intelligence artificielle pour un jeu Pacman : glouton, A* et Dijkstra."
+      ],
+      "tags": [
+        "Python",
+        "IA",
+        "Algorithmes de recherche",
+        "A*",
+        "Dijkstra"
+      ],
+      "github_url": "https://github.com/SylvieSidler/PacmanIA"
+    },
+    {
+      "id": "advent-of-code",
+      "category": "event",
+      "context": [
+        "Chaque décembre",
+        "Advent of Code"
+      ],
+      "project_title": "Défis algorithmiques quotidiens",
+      "project_paragraphs": [
+        "Participation à l’Advent of Code, le calendrier de puzzles de programmation : un exercice pour pratiquer l’algorithmique et comparer les approches."
+      ],
+      "tags": [
+        "Algorithmique",
+        "Résolution de problèmes"
+      ]
+    },
+    {
+      "id": "coding-week",
+      "category": "ecole",
+      "context": [
+        "École, 2e année",
+        "Coding Week"
+      ],
+      "project_title": "Un jeu de type Codenames en cinq jours",
+      "project_paragraphs": [
+        "Création d’un jeu inspiré de Codenames pendant une semaine entièrement dédiée au projet."
+      ],
+      "tags": [
+        "Java",
+        "Sprint de 5 jours",
+        "Travail d’équipe"
+      ],
+      "github_url": "https://github.com/SylvieSidler/CodingWeek"
+    },
+    {
+      "id": "cleanmap",
+      "category": "ecole",
+      "context": [
+        "École, 1re année"
+      ],
+      "project_title": "CleanMap",
+      "project_paragraphs": [
+        "Application web avec comptes utilisateurs pour signaler des sites à nettoyer sur une carte et coordonner les bénévoles via un forum par site."
+      ],
+      "tags": [
+        "Python",
+        "Flask",
+        "Authentification",
+        "Cartographie",
+        "HTML/CSS"
+      ],
+      "github_url": "https://github.com/SylvieSidler/CleanMap"
+    }
+  ],
+  "certifications": [
+    {
+      "period": "Obtenue en 2026",
+      "title": "Fortinet Certified Associate in Cybersecurity"
+    },
+    {
+      "period": "Obtenue en 2026",
+      "title": "Certified Keyfactor Core Professional"
+    },
+    {
+      "period": "Obtenue en 2023",
+      "title": "Gestion de projet (MOOC)"
+    },
+    {
+      "period": "En préparation",
+      "title": "ISC2 Certified in Cybersecurity (CC)"
+    },
+    {
+      "period": "En préparation",
+      "title": "Developing Secure Software (LFD121)"
+    }
+  ],
+  "education": [
+    {
+      "period": "2023 – 2026",
+      "title": "TELECOM Nancy, diplôme d’ingénieur (bac+5)",
+      "description": "École d’ingénieurs en informatique et sciences du numérique. Approfondissement cybersécurité Internet Systems and Security."
+    },
+    {
+      "period": "Février 2026",
+      "title": "Cyber Humanum Est",
+      "description": "Exercice de cyberguerre de trois jours sous l’égide du ComCyber."
+    },
+    {
+      "period": "2021 – 2023",
+      "title": "Prépa INP Nancy",
+      "description": "Spécialisation informatique et mathématiques."
+    }
+  ],
+  "animest": {
+    "description": "Anim’Est est une convention dédiée à la culture japonaise et à la pop culture, organisée chaque année depuis 2003 par une association étudiante bénévole.",
+    "website": "https://animest.net",
+    "about_intro": "J’ai contribué à quatre éditions (2023–2026), dont celle de 2025 comme présidente du Conseil d’administration.",
+    "cv_intro": "J’ai contribué à quatre éditions de 2023 à 2026.",
+    "facts": [
+      {
+        "value": "7 500",
+        "label": "visiteurs uniques en 2025"
+      },
+      {
+        "value": "8 300",
+        "label": "entrées en 2025"
+      },
+      {
+        "value": "150",
+        "label": "bénévoles mobilisés"
+      },
+      {
+        "value": "32",
+        "label": "responsables et membres du CA dans l'équipe"
+      },
+      {
+        "value": "1 an",
+        "label": "de pilotage de projet"
+      }
+    ],
+    "editions": [
+      {
+        "year": "2026",
+        "role": "Responsable Passation",
+        "summary": "Accompagnement de la nouvelle équipe et transmission des informations.",
+        "details": "Accompagnement de la nouvelle équipe tout au long de l’année : conseils, réponses aux questions et transmission des informations pour assurer la continuité."
+      },
+      {
+        "year": "2025",
+        "role": "Présidente",
+        "summary": "Pilotage de l’équipe, relations avec les partenaires et les sponsors.",
+        "details": "Pilotage d’une équipe de 32 responsables et coordination avec sponsors, institutions, équipe du lieu et bénévoles. Présentations auprès d’étudiants, de l’Université et de la presse, création de procédures et de supports graphiques. Gestion du Google Workspace et de Google Sheets (macros) ; automatisation en Python de la signature de près de 100 documents. Bilan de l'édition : 7 500 visiteurs uniques, 8 300 entrées et bilan positif."
+      },
+      {
+        "year": "2024",
+        "role": "Responsable Créateurs",
+        "summary": "Sélection et accompagnement des créateurs, organisation de leur accueil.",
+        "details": "Mise à jour du règlement, inscriptions et sélection des créateurs ; génération des contrats et factures et suivi de leurs signatures. Préparation des stands et de la signalétique, encadrement de cinq assistants. Post-mortem et passation réalisés ; retours des créateurs : 4,8/5."
+      },
+      {
+        "year": "2023",
+        "role": "Assistante Graphisme et Créateurs",
+        "summary": "Aide aux créateurs et réalisation de supports graphiques.",
+        "details": "Aide aux créateurs pendant le week-end (installation des stands, rondes et distribution de collations) et contributions graphiques : mise en page du dossier de presse et autres créations."
+      }
+    ]
+  }
+}

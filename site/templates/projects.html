@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block banner %}
+<div class="page-head"><div class="wrap">
+  <h1>Projets</h1>
+  <p class="lead">Expériences professionnelles, exercices et projets d’école.</p>
+</div></div>
+{% endblock %}
+{% block content %}
+<section id="projets">
+  <div class="wrap">
+    <h2>Expériences et réalisations</h2>
+    <p class="intro">La barre colorée à gauche distingue l’expérience professionnelle, les événements et les projets d’école.</p>
+    <div class="filters" role="group" aria-label="Filtrer les projets">
+      <button type="button" data-f="all" aria-pressed="true">Tous</button>
+      <button type="button" data-f="stage" aria-pressed="false">Expérience pro</button>
+      <button type="button" data-f="event" aria-pressed="false">Événements</button>
+      <button type="button" data-f="ecole" aria-pressed="false">Projets d’école</button>
+    </div>
+    <ul class="list" id="list">
+      {% for record in data.records %}
+      <li class="p" id="{{ record.id }}" data-c="{{ record.category }}">
+        <div class="ctx">{% for line in record.context %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</div>
+        <div>
+          <h3>{{ record.project_title }}</h3>
+          {% for paragraph in record.project_paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+          {% if record.tags %}
+          <ul class="tags">{% for tag in record.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+          {% endif %}
+          {% if record.github_url %}<a href="{{ record.github_url }}" rel="noopener noreferrer">Voir sur GitHub</a>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="script.js" defer></script>
+{% endblock %}

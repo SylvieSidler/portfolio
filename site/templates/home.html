@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block banner %}
+<header>
+  <div class="wrap">
+    <h1>{{ site.first_name }} <span>{{ site.last_name }}</span></h1>
+    <p class="role">{{ data.home.role }}</p>
+    <p class="lead">{{ data.home.introduction }}</p>
+    <ul class="links">
+      <li><a href="projets.html">Explorer mes projets</a></li>
+      <li><a href="cv.html">Voir mon CV</a></li>
+      <li><a href="a-propos.html">À propos</a></li>
+    </ul>
+  </div>
+</header>
+{% endblock %}
+{% block content %}
+<section>
+  <div class="wrap">
+    <h2>En bref</h2>
+    <ul class="home-highlights">
+      {% for item in data.home.highlights %}
+      <li><strong>{{ item.label }}</strong>{{ item.text }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>Projets à la une</h2>
+    <p class="intro">Quelques réalisations en cybersécurité, développement logiciel et systèmes embarqués.</p>
+    <ul class="featured-grid">
+      {% for record in featured_records %}
+      <li>
+        <h3><a href="projets.html#{{ record.id }}">{{ record.project_title }}</a></h3>
+        <p>{{ record.featured_description }}</p>
+        <ul class="tags">
+          {% for tag in record.tags[:3] %}<li>{{ tag }}</li>{% endfor %}
+        </ul>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="more"><a href="projets.html">Voir tous les projets</a></p>
+  </div>
+</section>
+{% endblock %}

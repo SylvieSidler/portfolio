@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block banner %}
+<div class="page-head"><div class="wrap"><h1>À propos</h1></div></div>
+{% endblock %}
+{% block content %}
+<section>
+  <div class="wrap cols">
+    <div class="prose">
+      <h2>Qui je suis</h2>
+      {% for paragraph in data.about.who %}<p>{{ paragraph }}</p>{% endfor %}
+    </div>
+    <div class="prose">
+      <h2>Ce qui me motive</h2>
+      {% for paragraph in data.about.motivation %}<p>{{ paragraph }}</p>{% endfor %}
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap prose">
+    <h2>TELECOM Nancy</h2>
+    <p>{{ data.about.telecom.description }}</p>
+    <p class="links-row more"><a href="{{ data.about.telecom.url }}" target="_blank" rel="noopener noreferrer">{{ data.about.telecom.link_text }}</a></p>
+  </div>
+</section>
+<section id="animest">
+  <div class="wrap anim">
+    <div>
+      <h2>Anim’Est, au-delà du code</h2>
+      <p class="intro">{{ data.animest.description }} {{ data.animest.about_intro }} <a href="{{ data.animest.website }}" target="_blank" rel="noopener noreferrer">Découvrir Anim’Est</a></p>
+      <ul class="facts">
+        {% for fact in data.animest.facts %}
+        <li><b>{{ fact.value }}</b>{{ fact.label }}</li>
+        {% endfor %}
+      </ul>
+      <ul class="roles">
+        {% for edition in data.animest.editions %}
+        <li><strong>{{ edition.year }} – {{ edition.role }}</strong> : {{ edition.summary }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <figure class="poster">
+      <img src="animest2025.png" alt="Affiche de l’édition 2025 d’Anim’Est" loading="lazy">
+      <figcaption>Affiche de l’édition 2025</figcaption>
+    </figure>
+  </div>
+</section>
+{% endblock %}

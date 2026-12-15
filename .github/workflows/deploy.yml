@@ -19,10 +19,15 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances de génération
+        run: python -m pip install -r requirements-build.txt
       - name: Générer le site
         run: python3 .github/scripts/build_site.py
       - name: Vérifier les pages et leurs liens locaux
-        run: python3 .github/scripts/validate_site.py site
+        run: python3 .github/scripts/validate_site.py dist
 
   build:
     needs: validate
@@ -34,12 +39,17 @@ jobs:
       id-token: write
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances de génération
+        run: python -m pip install -r requirements-build.txt
       - name: Générer le site
         run: python3 .github/scripts/build_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: site
+          path: dist
 
   deploy:
     needs: build

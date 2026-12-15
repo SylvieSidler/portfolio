@@ -1,61 +1,113 @@
-import html
 import json
 import re
 import shutil
 from pathlib import Path
+from urllib.parse import urlsplit
+
+from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "site"
 OUTPUT = ROOT / "dist"
-ASSETS = ("style.css", "CV-Sylvie_Sidler.pdf", "animest2025.png")
-ACTIVE_LINKS = {"projects", "cv", "about"}
+DATA_FILE = SOURCE / "content.json"
+ASSETS = ("style.css", "CV-Sylvie_Sidler.pdf", "animest2025.png", "script.js")
+PAGES = {
+    "home": ("index.html", "home.html"),
+    "projects": ("projets.html", "projects.html"),
+    "cv": ("cv.html", "cv.html"),
+    "about": ("a-propos.html", "about.html"),
+}
+ALLOWED_CATEGORIES = {"stage", "event", "ecole"}
+
+
+def require_https_url(value, label):
+    parsed = urlsplit(value)
+    if parsed.scheme != "https" or not parsed.netloc:
+        raise ValueError(f"{label} must be an absolute HTTPS URL")
+
+
+def load_content():
+    with DATA_FILE.open(encoding="utf-8") as content_file:
+        data = json.load(content_file)
+
+    required_pages = set(PAGES)
+    if set(data.get("pages", {})) != required_pages:
+        raise ValueError(f"content.json must define pages: {', '.join(sorted(required_pages))}")
+
+    records = data.get("records")
+    if not isinstance(records, list):
+        raise ValueError("content.json must define records as a list")
+
+    record_ids = set()
+    for record in records:
+        record_id = record.get("id", "")
+        if not re.fullmatch(r"[a-z0-9-]+", record_id) or record_id in record_ids:
+            raise ValueError(f"Invalid or duplicate record id: {record_id}")
+        record_ids.add(record_id)
+        if record.get("category") not in ALLOWED_CATEGORIES:
+            raise ValueError(f"Invalid category for record {record_id}")
+        if "github_url" in record:
+            require_https_url(record["github_url"], f"github_url for {record_id}")
+
+    featured_ids = data.get("home", {}).get("featured_projects", [])
+    for record_id in featured_ids:
+        if record_id not in record_ids:
+            raise ValueError(f"Unknown featured project: {record_id}")
+        record = next(item for item in records if item["id"] == record_id)
+        if not record.get("featured_description"):
+            raise ValueError(f"Featured project has no description: {record_id}")
+
+    site = data.get("site", {})
+    for key in ("linkedin", "github"):
+        require_https_url(site.get(key, ""), f"site.{key}")
+    require_https_url(data.get("animest", {}).get("website", ""), "animest.website")
+    require_https_url(data.get("about", {}).get("telecom", {}).get("url", ""), "about.telecom.url")
+
+    email = site.get("email", "")
+    if not email or any(character in email for character in "\r\n<>\"'"):
+        raise ValueError("site.email must be a plain email address")
+
+    return data
 
 
 def main():
-    template = (SOURCE / "templates" / "base.html").read_text(encoding="utf-8")
-    pages = json.loads((SOURCE / "pages.json").read_text(encoding="utf-8"))
-    OUTPUT.mkdir(exist_ok=True)
+    if OUTPUT.is_symlink():
+        raise ValueError(f"Build output must not be a symlink: {OUTPUT}")
 
-    for name, metadata in pages.items():
-        if not re.fullmatch(r"[a-z0-9-]+", name):
-            raise ValueError(f"Invalid page name: {name}")
-        if metadata.get("active") not in ACTIVE_LINKS:
-            raise ValueError(f"Invalid active navigation item for {name}")
+    data = load_content()
+    templates = SOURCE / "templates"
+    environment = Environment(
+        loader=FileSystemLoader(templates),
+        autoescape=select_autoescape(("html", "xml")),
+        undefined=StrictUndefined,
+    )
+    records_by_id = {record["id"]: record for record in data["records"]}
+    featured_records = [
+        records_by_id[record_id]
+        for record_id in data["home"]["featured_projects"]
+    ]
+    cv_records = [record for record in data["records"] if "cv" in record]
 
-        content = (SOURCE / "pages" / f"{name}.html").read_text(encoding="utf-8").strip()
-        scripts = []
-        for script in metadata.get("scripts", []):
-            if Path(script).name != script:
-                raise ValueError(f"Invalid script path for {name}: {script}")
-            script_path = SOURCE / script
-            if not script_path.is_file():
-                raise FileNotFoundError(f"Script not found: {script_path}")
-            scripts.append(f'<script src="{html.escape(script, quote=True)}" defer></script>')
-
-        values = {
-            "title": html.escape(metadata["title"], quote=True),
-            "description": html.escape(metadata["description"], quote=True),
-            "nav_projects": ' aria-current="page"' if metadata["active"] == "projects" else "",
-            "nav_cv": ' aria-current="page"' if metadata["active"] == "cv" else "",
-            "nav_about": ' aria-current="page"' if metadata["active"] == "about" else "",
-            "content": content,
-            "scripts": "\n".join(scripts),
-        }
-        rendered = template
-        for key, value in values.items():
-            rendered = rendered.replace("{{" + key + "}}", value)
-        if re.search(r"\{\{[a-z_]+\}\}", rendered):
-            raise ValueError(f"Unresolved template placeholder in {name}")
-        (OUTPUT / f"{name}.html").write_text(rendered, encoding="utf-8")
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    for page_id, (filename, template_name) in PAGES.items():
+        rendered = environment.get_template(template_name).render(
+            data=data,
+            site=data["site"],
+            page=data["pages"][page_id],
+            active_page=page_id,
+            featured_records=featured_records,
+            cv_records=cv_records,
+        )
+        (OUTPUT / filename).write_text(rendered, encoding="utf-8")
 
     for asset in ASSETS:
-        shutil.copy2(SOURCE / asset, OUTPUT / asset)
+        source_asset = SOURCE / asset
+        if not source_asset.is_file():
+            raise FileNotFoundError(f"Required site asset not found: {source_asset}")
+        shutil.copy2(source_asset, OUTPUT / asset)
 
-    for script in {script for page in pages.values() for script in page.get("scripts", [])}:
-        shutil.copy2(SOURCE / script, OUTPUT / script)
-
-    print(f"Built {len(pages)} pages in {OUTPUT}")
+    print(f"Built {len(PAGES)} pages in {OUTPUT}")
 
 
 if __name__ == "__main__":
